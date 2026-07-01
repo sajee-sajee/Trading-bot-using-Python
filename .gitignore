@@ -1,0 +1,7 @@
+venv/
+.env
+.DS_Store
+*.log
+temp_check.txt
+__pycache__/
+*.pyc
